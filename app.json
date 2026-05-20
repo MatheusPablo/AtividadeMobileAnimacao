@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Gosto / Não Gosto",
+    "slug": "drag-gosto-nao-gosto",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0f0f"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.dev.draggostonao"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0f0f"
+      },
+      "package": "com.dev.draggostonao"
+    },
+    "newArchEnabled": true,
+    "plugins": [],
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
